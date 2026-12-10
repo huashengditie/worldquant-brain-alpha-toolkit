@@ -1,6 +1,3 @@
-# alphaPipeline778
-Automated alpha research and submission toolkit for the WorldQuant Brain platform. Supports datafield search, template-based alpha generation, batch simulation with auto re-login, result filtering, variation testing, and structured Markdown reporting for submission-ready alphas.
-
 # WorldQuant Brain Alpha Automation Toolkit
 
 This repository provides a structured automation framework for alpha research and submission on the WorldQuant Brain platform. It streamlines the full workflow from alpha generation to submission, improving research efficiency and scalability.

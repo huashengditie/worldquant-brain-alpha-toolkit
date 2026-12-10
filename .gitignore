@@ -1,0 +1,4 @@
+credential.txt
+credentials.json
+*.log
+__pycache__/
